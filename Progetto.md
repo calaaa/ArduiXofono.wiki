@@ -2,7 +2,7 @@
     1. Preprogetto
         1. [Descrizione progetto](https://github.com/calaaa/ArduiXofono/wiki/Descrizione-progetto)
     2. Preanalisi
-        1. [Analisi di fattibilità HW-SW]
+        1. [Analisi di fattibilità HW-SW](https://github.com/calaaa/ArduiXofono/wiki/Analisi-di-fattibilit%C3%A0-HW-SW)
         2. [Analisi situazione di mercato]
     3. Creazione struttura organizzativa
         1. [Stesura mansionario]

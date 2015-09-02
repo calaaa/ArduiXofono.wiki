@@ -6,12 +6,12 @@
         2. [Analisi situazione di mercato]
     3. Creazione struttura organizzativa
         1. [Stesura mansionario]
-        2. [Stesura matrice responsabilità](http://sourceforge.net/projects/arduixofono/files/Matrice%20responsabilita.xls/download)
+        2. [Stesura matrice responsabilità]
         3. Revisione struttura organizzativa
     4. Analisi e stesura diagrammi di progetto
         1. Stesura bozza WBS
         2. Identificazione delle risorse umane, HW e SW
-        3. [Stesura bozza diagramma Gantt](http://sourceforge.net/projects/arduixofono/files/Diagramma%20di%20Gantt.xls/download)
+        3. [Stesura bozza diagramma Gantt]
         4. Stesura bozza GUI
         5. Stesura bozza diagrammi UML
             1. UML Casi d’uso

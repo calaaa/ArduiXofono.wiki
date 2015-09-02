@@ -6,7 +6,7 @@
         2. [Analisi situazione di mercato](https://github.com/calaaa/ArduiXofono/wiki/Analisi-situazione-di-mercato)
     3. Creazione struttura organizzativa
         1. [Stesura mansionario](https://github.com/calaaa/ArduiXofono/wiki/Stesura-mansionario)
-        2. [Stesura matrice responsabilità]
+        2. [Stesura matrice responsabilità](https://github.com/calaaa/ArduiXofono/blob/master/Matrice%20responsabilita.xls)
         3. Revisione struttura organizzativa
     4. Analisi e stesura diagrammi di progetto
         1. Stesura bozza WBS

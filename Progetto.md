@@ -5,7 +5,7 @@
         1. [Analisi di fattibilità HW-SW](https://github.com/calaaa/ArduiXofono/wiki/Analisi-di-fattibilit%C3%A0-HW-SW)
         2. [Analisi situazione di mercato](https://github.com/calaaa/ArduiXofono/wiki/Analisi-situazione-di-mercato)
     3. Creazione struttura organizzativa
-        1. [Stesura mansionario]
+        1. [Stesura mansionario](https://github.com/calaaa/ArduiXofono/wiki/Stesura-mansionario)
         2. [Stesura matrice responsabilità]
         3. Revisione struttura organizzativa
     4. Analisi e stesura diagrammi di progetto

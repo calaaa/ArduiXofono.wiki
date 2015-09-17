@@ -11,7 +11,7 @@
     4. Analisi e stesura diagrammi di progetto
         1. Stesura bozza WBS
         2. Identificazione delle risorse umane, HW e SW
-        3. [Stesura bozza diagramma Gantt](https://github.com/calaaa/ArduiXofono/blob/master/Diagramma%20di%20Gantt.xls)
+        3. Stesura bozza diagramma Gantt
         4. Stesura bozza GUI
         5. Stesura bozza diagrammi UML
             1. UML Casi d’uso
